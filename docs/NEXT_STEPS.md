@@ -40,7 +40,7 @@ DueDish는 사용자가 연결한 프로젝트명으로 표시합니다. 공식 
 | APP-FRIDGE | 부분 완료 | DueDish 소개 반영·도움말 신규 작성 | 공식 출시명·한국어명, 지원 플랫폼, 상세 기능, 사용법, 자주 묻는 질문. 개발 단계·TestFlight 미진행·도움말 미작성 확인 완료 | 이름은 `assets/site.js`의 `fridge`, 본문은 `fridge/index.html`, 홈 설명은 `index.html` |
 | APP-GAME | 부분 완료 (2026-11-05 표시명 반영) | 새 게임 (기획 중) / New Game (In Planning) 표시·이후 소개와 FAQ 작성 | 기획 단계 및 임시 표시명 확인 완료. 확정 이름, 장르·기능, 지원 플랫폼, 공개 가능한 출시 정보 | 이름은 `assets/site.js`의 `game`, 본문은 `game/index.html`, 홈 설명은 `index.html`. 출시 확인 전 ‘출시 예정’ 유지 |
 | PRIVACY-FRIDGE | 미완료 | 냉장고 앱 정책 확정 | 아래 앱별 정보 양식의 실제 처리 내용 | `fridge/privacy/index.html`의 한국어·영어. 추측으로 ‘수집하지 않음’ 처리 금지 |
-| PRIVACY-GAME | 미완료 | 게임 정책 확정 | 아래 앱별 정보 양식의 실제 처리 내용 | `game/privacy/index.html`의 한국어·영어. 광고·분석 SDK는 실제 사용 여부 확인 |
+| PRIVACY-GAME | 완료 (2026-12-14, 배포 전 확인 필요) | 한 방에 날려버려 비공개 테스트용 방침 작성 | 게임 코드 확인: 계정·서버·광고·분석 SDK 없음, 플레이 기록은 사용자가 [기록 보내기]로만 전송, Unity 엔진 진단(UnityConnectSettings `m_EngineDiagnosticsEnabled: 1`)은 자동 전송 | `game/privacy/index.html` 한국어·영어. 진단을 끄면 1-3·3장 수정. 영어 이름 `Blast Away (working title)`는 임시 |
 | DELETE-TAMEIO | 미완료 | 타미오 삭제 지원 운영 기준 | 요청자 확인 방법, 처리 기한, 지원 이메일 기록의 보존 예외·근거·기간 | `tameio/delete-account/index.html`. 서비스 회원계정이 없는 기존 설명과 장부 자산 계정을 구분 |
 | DELETE-FRIDGE | 미완료 | 냉장고 앱 삭제 절차 완성 | 계정 존재 여부, 앱 내/외 삭제 절차, 삭제 범위, 보존 예외·기간, 처리 기한, 복구·구독 관계 | `fridge/delete-account/index.html`. 실제 제공 가능한 경로를 안내 |
 | DELETE-GAME | 미완료 | 게임 삭제 절차 완성 | 계정 존재 여부, 앱 내/외 삭제 절차, 삭제 범위, 보존 예외·기간, 처리 기한, 복구·구독 관계 | `game/delete-account/index.html`. 실제 제공 가능한 경로를 안내 |
