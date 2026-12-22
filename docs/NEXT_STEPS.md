@@ -40,10 +40,10 @@ DueDish는 사용자가 연결한 프로젝트명으로 표시합니다. 공식 
 | APP-FRIDGE | 부분 완료 | DueDish 소개 반영·도움말 신규 작성 | 공식 출시명·한국어명, 지원 플랫폼, 상세 기능, 사용법, 자주 묻는 질문. 개발 단계·TestFlight 미진행·도움말 미작성 확인 완료 | 이름은 `assets/site.js`의 `fridge`, 본문은 `fridge/index.html`, 홈 설명은 `index.html` |
 | APP-GAME | 부분 완료 (2026-11-05 표시명 반영) | 새 게임 (기획 중) / New Game (In Planning) 표시·이후 소개와 FAQ 작성 | 기획 단계 및 임시 표시명 확인 완료. 확정 이름, 장르·기능, 지원 플랫폼, 공개 가능한 출시 정보 | 이름은 `assets/site.js`의 `game`, 본문은 `game/index.html`, 홈 설명은 `index.html`. 출시 확인 전 ‘출시 예정’ 유지 |
 | PRIVACY-FRIDGE | 미완료 | 냉장고 앱 정책 확정 | 아래 앱별 정보 양식의 실제 처리 내용 | `fridge/privacy/index.html`의 한국어·영어. 추측으로 ‘수집하지 않음’ 처리 금지 |
-| PRIVACY-GAME | 완료 (2026-12-14, 배포 전 확인 필요) | 한 방에 날려버려 비공개 테스트용 방침 작성 | 게임 코드 확인: 계정·서버·광고·분석 SDK 없음, 플레이 기록은 사용자가 [기록 보내기]로만 전송, Unity 엔진 진단(UnityConnectSettings `m_EngineDiagnosticsEnabled: 1`)은 자동 전송 | `game/privacy/index.html` 한국어·영어. 진단을 끄면 1-3·3장 수정. 영어 이름 `Blast Away (working title)`는 임시 |
+| PRIVACY-GAME | 완료 (2026-12-22 개정) | 한 방에 날려버려 방침: 손님 계정·클라우드 저장(Firebase), Google·Apple 계정 연결(선택), 보상형 광고(AdMob), 앱 내 결제 반영 | 게임 코드 확인(404HumanMode 저장소 568192d 이후): Firebase Auth 익명 로그인·Firestore 저장, AdMob 11.8.0(SDK 25.6.0) 공식 데이터 공개 안내, Unity 진단 | `game/privacy/index.html` 한국어·영어. 영어 이름 `Blast Away (working title)`는 임시 |
 | DELETE-TAMEIO | 미완료 | 타미오 삭제 지원 운영 기준 | 요청자 확인 방법, 처리 기한, 지원 이메일 기록의 보존 예외·근거·기간 | `tameio/delete-account/index.html`. 서비스 회원계정이 없는 기존 설명과 장부 자산 계정을 구분 |
 | DELETE-FRIDGE | 미완료 | 냉장고 앱 삭제 절차 완성 | 계정 존재 여부, 앱 내/외 삭제 절차, 삭제 범위, 보존 예외·기간, 처리 기한, 복구·구독 관계 | `fridge/delete-account/index.html`. 실제 제공 가능한 경로를 안내 |
-| DELETE-GAME | 미완료 | 게임 삭제 절차 완성 | 계정 존재 여부, 앱 내/외 삭제 절차, 삭제 범위, 보존 예외·기간, 처리 기한, 복구·구독 관계 | `game/delete-account/index.html`. 실제 제공 가능한 경로를 안내 |
+| DELETE-GAME | 완료 (2026-12-22) | 게임 계정 삭제 절차 | 앱 내 설정 → 계정 → 계정 삭제(즉시, 클라우드 저장·계정), 앱 없이 support@ 메일(7일 안 처리), 결제·광고·Unity 진단 보존 안내 | `game/delete-account/index.html`. Play 데이터 보안 계정 삭제 URL |
 | TERMS-01 | 미완료 | 이용약관 확정 | 유료 서비스·결제·구독·해지·환불 조건, 변경 고지, 준거법·분쟁 절차·관할, 시행일 | `terms/index.html`의 한국어·영어. 앱 및 스토어 운영 조건과 일치 |
 
 ### 배포·심사 확인

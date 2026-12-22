@@ -10,42 +10,60 @@
 <header class="site-header"><div class="wrap header-inner"><a class="brand" href="/"><span class="brand-mark" aria-hidden="true">p</span>Paidia Studio</a><nav class="site-nav" aria-label="주 메뉴 / Main navigation"><a href="/#apps">앱과 게임 / Apps</a><a href="/about/">스튜디오 / About</a><a href="/contact/">문의 / Contact</a><a href="/game/privacy/#en" lang="en">English ↓</a></nav></div></header>
 <main id="main" class="wrap"><div class="prose"><div class="page-head"><p class="eyebrow">PAIDIA STUDIO</p><h1>한 방에 날려버려 개인정보처리방침 / Privacy</h1><p></p></div><nav class="language-nav" aria-label="언어 / Language"><a href="/game/privacy/#ko">한국어</a><a href="/game/privacy/#en" lang="en">English</a></nav><section id="ko" lang="ko"><p class="notice">현재 지인 대상 비공개 테스트 중입니다 (Google Play 비공개·내부 테스트, TestFlight).</p><p><a class="button secondary" href="/game/">앱 소개·지원</a><a class="button secondary" href="/game/privacy/">개인정보처리방침</a><a class="button secondary" href="/game/delete-account/">계정·데이터 삭제</a></p>
 <h2>개인정보 처리방침</h2>
-<p class="updated">한 방에 날려버려 (가제) · 최종 수정일 2026-12-14</p>
-<p class="lead"><strong>한 방에 날려버려는 회원가입·로그인이 없고, 저희 서버도 없습니다.</strong> 게임 진행은 기기 안에만 저장됩니다. 저희가 받는 정보는 사용자가 [기록 보내기]로 <strong>직접 보낸 플레이 기록</strong>뿐입니다. 다만 게임 엔진(Unity)이 앱 오류 진단 정보를 Unity로 자동으로 보냅니다(아래 1-3).</p>
+<p class="updated">한 방에 날려버려 (가제) · 최종 수정일 2026-12-22</p>
+<p class="lead">게임 진행은 기기와 <strong>클라우드 저장소(Google Firebase)</strong>에 저장됩니다. 앱을 처음 켜면 이름 없는 <strong>손님 계정</strong>이 자동으로 만들어지고, Google·Apple 계정 연결은 선택입니다. 게임에는 사용자가 골라서 보는 <strong>보상형 광고(Google AdMob)</strong>와 <strong>앱 내 결제(Google Play·App Store)</strong>가 있습니다.</p>
 
 <h2>1. 처리하는 정보</h2>
-<h3>1-1. 게임 저장 데이터</h3>
+<h3>1-1. 게임 저장 데이터 (모든 사용자)</h3>
 <table>
-  <tr><th>항목</th><td>게임 진행(깬 스테이지·별), 장비, 게임 재화, 설정(소리·그래픽·언어)</td></tr>
-  <tr><th>저장 위치</th><td>기기 안 앱 전용 저장소. 저희에게 보내지 않습니다.</td></tr>
-  <tr><th>보유 기간</th><td>앱을 지울 때까지</td></tr>
+  <tr><th>항목</th><td>게임 진행(깬 스테이지·별), 장비, 게임 재화, 산 상품 기록, 설정(소리·그래픽·언어), 저장 시각, 기기 모델명, 손님 계정 ID(무작위)</td></tr>
+  <tr><th>저장 위치</th><td>기기 안 앱 전용 저장소와 Google Firebase(Cloud Firestore)의 계정별 저장 칸</td></tr>
+  <tr><th>목적</th><td>진행 백업, 계정을 연결한 경우 기기를 바꿔도 이어 하기</td></tr>
+  <tr><th>보유 기간</th><td>계정을 지울 때까지 (설정 → 계정 → 계정 삭제를 누르면 바로 지워짐)</td></tr>
 </table>
-<h3>1-2. 플레이 기록 (테스트 버전)</h3>
+<h3>1-2. 계정 연결 (선택)</h3>
+<table>
+  <tr><th>항목</th><td>Google 또는 Apple 계정 식별자, 이메일 주소(Apple의 "이메일 가리기"를 고르면 Apple이 주는 대리 주소), 계정이 알려 주는 이름</td></tr>
+  <tr><th>수집 방법</th><td>사용자가 설정 → 계정에서 [Google로 연결]·[Apple로 연결]을 누를 때만. 저장은 Google Firebase Authentication</td></tr>
+  <tr><th>목적</th><td>로그인과 기기 변경 때 이어 하기</td></tr>
+  <tr><th>보유 기간</th><td>계정을 지울 때까지</td></tr>
+</table>
+<h3>1-3. 광고 (Google AdMob)</h3>
+<table>
+  <tr><th>항목</th><td>IP 주소(대략적인 위치), 광고 식별자(안드로이드 광고 ID, 아이폰은 추적을 허용한 경우의 IDFA), 앱 상호작용(광고 보기·누르기, 앱 실행), 진단 정보(충돌·성능)</td></tr>
+  <tr><th>수집 방법</th><td>앱 안의 Google 광고 도구가 자동으로 Google에 보냅니다. 광고는 사용자가 [광고 보기]를 누를 때만 나옵니다</td></tr>
+  <tr><th>목적</th><td>광고 보여 주기와 측정, 부정 사용 막기, 분석</td></tr>
+  <tr><th>맞춤 광고 끄기</th><td>아이폰: 추적 허용 창에서 거절(또는 설정 → 개인정보 보호 → 추적). 안드로이드: 설정 → 개인정보 보호 → 광고에서 광고 ID 삭제. 유럽·영국 등: 동의 창과 게임 설정의 [광고 개인정보 선택]. 거절해도 게임과 보상형 광고는 그대로입니다</td></tr>
+</table>
+<p>Google의 처리 방식: <a href="https://policies.google.com/privacy">Google 개인정보처리방침</a>, <a href="https://policies.google.com/technologies/partner-sites">Google이 파트너 앱의 정보를 사용하는 방식</a></p>
+<h3>1-4. 결제</h3>
+<p>결제는 Google Play와 App Store가 처리하며, 카드 번호 등 결제 수단 정보는 저희가 받지 않습니다. 앱은 어떤 상품을 샀는지와 거래 번호만 받아 상품 지급과 구매 복원에 씁니다.</p>
+<h3>1-5. 플레이 기록 (테스트 버전)</h3>
 <table>
   <tr><th>항목</th><td>판 결과(스테이지·시간·처치 수), 고른 스킬 카드, 판 안 움직임·맞은 곳 요약, 앱 빌드 번호, 기기 모델명·운영체제 버전·그래픽 설정</td></tr>
-  <tr><th>수집 방법</th><td>기기 안에 저장됩니다(정해진 용량 안에서 오래된 것부터 지움). <strong>사용자가 설정의 [기록 보내기]를 누를 때만</strong>, 사용자가 고른 앱(메일·메신저 등)으로 전송됩니다. 자동으로 보내지 않습니다.</td></tr>
+  <tr><th>수집 방법</th><td>기기 안에 저장됩니다(정해진 용량 안에서 오래된 것부터 지움). <strong>사용자가 설정의 [기록 보내기]를 누를 때만</strong>, 사용자가 고른 앱(메일·메신저 등)으로 전송됩니다.</td></tr>
   <tr><th>목적</th><td>난이도 조정과 오류 수정</td></tr>
-  <tr><th>보유 기간</th><td>보내 주신 기록은 게임 개선에만 쓰고, 테스트가 끝나면 지웁니다. 삭제를 요청하시면 바로 지웁니다.</td></tr>
+  <tr><th>보유 기간</th><td>테스트가 끝나면 지웁니다. 삭제를 요청하시면 바로 지웁니다.</td></tr>
 </table>
-<h3>1-3. 게임 엔진 진단 정보 (Unity)</h3>
+<h3>1-6. 게임 엔진 진단 정보 (Unity)</h3>
 <table>
   <tr><th>항목</th><td>앱 충돌·오류 정보, 앱 성능 정보, 설치마다 만들어지는 무작위 식별자</td></tr>
   <tr><th>수집 방법</th><td>게임 엔진 Unity의 진단 기능이 자동으로 Unity Technologies에 보냅니다.</td></tr>
   <tr><th>목적</th><td>앱 충돌과 오류 원인 찾기</td></tr>
   <tr><th>보유 기간</th><td>Unity 기본 90일</td></tr>
 </table>
-<h3>1-4. 처리하지 않는 정보</h3>
-<p>이름·이메일·전화번호·주소록·위치·사진·광고 식별자는 수집하지 않습니다. 게임에 광고·추적 도구가 없고, 테스트 버전에는 실제 결제가 없습니다.</p>
+<h3>1-7. 처리하지 않는 정보</h3>
+<p>전화번호·주소록·정확한 위치·사진·결제 수단 정보는 수집하지 않습니다.</p>
 
 <h2>2. 제3자 제공</h2>
-<p>사용자 정보를 다른 회사나 사람에게 팔거나 제공하지 않습니다.</p>
+<p>사용자 정보를 팔지 않습니다. 다만 1-3의 광고 정보는 Google이 광고를 보여 주고 측정하기 위해 직접 받습니다.</p>
 
 <h2>3. 처리 위탁 및 국외 이전</h2>
 <table>
-  <tr><th>받는 곳</th><td>Unity Technologies (미국 등)</td></tr>
-  <tr><th>항목</th><td>1-3의 엔진 진단 정보</td></tr>
-  <tr><th>목적</th><td>앱 충돌·오류 진단</td></tr>
-  <tr><th>시점·방법</th><td>앱을 쓰는 동안 인터넷으로 자동 전송</td></tr>
+  <tr><th>Google LLC (미국 등)</th><td>Firebase: 1-1 게임 저장 데이터, 1-2 계정 정보 — 저장·로그인 / AdMob: 1-3 광고 정보 — 광고</td></tr>
+  <tr><th>Apple Inc. (미국 등)</th><td>Apple로 연결할 때 1-2의 계정 정보 — 로그인</td></tr>
+  <tr><th>Unity Technologies (미국 등)</th><td>1-6 엔진 진단 정보 — 오류 진단</td></tr>
+  <tr><th>시점·방법</th><td>앱을 쓰는 동안 인터넷으로 암호화(TLS)해 전송</td></tr>
 </table>
 <p>Unity의 처리 방식: <a href="https://unity.com/legal/game-player-and-app-user-privacy-policy">Unity 게임 플레이어·앱 사용자 개인정보처리방침</a></p>
 
@@ -54,36 +72,40 @@
 
 <h2>5. 이용자의 권리</h2>
 <ul>
+  <li><strong>계정 삭제:</strong> 게임 설정 → 계정 → [계정 삭제]를 두 번 누르면 클라우드 저장과 계정 정보가 바로 지워집니다. 앱 없이 지우는 방법은 <a href="/game/delete-account/">계정·데이터 삭제</a> 페이지에 있습니다.</li>
   <li>기기 안의 게임 데이터는 앱을 지우면 함께 지워집니다.</li>
-  <li>보내 주신 플레이 기록의 열람·삭제는 아래 이메일로 요청해 주세요. 보내신 날짜와 방법(메일 주소 등)을 알려 주시면 찾아서 처리합니다.</li>
-  <li>엔진 진단 정보는 이름·연락처와 연결되지 않은 무작위 식별자로만 묶여 있습니다. 삭제를 원하시면 이메일로 알려 주세요. Unity에 삭제를 요청하겠습니다.</li>
+  <li>보내 주신 플레이 기록과 엔진 진단 정보의 열람·삭제는 아래 이메일로 요청해 주세요.</li>
+  <li>맞춤 광고는 1-3의 방법으로 언제든 끌 수 있습니다.</li>
 </ul>
 
 <h2>6. 안전성 확보</h2>
-<p>게임 데이터와 플레이 기록은 운영체제가 보호하는 앱 전용 저장소에만 둡니다. 보내 주신 기록은 개발자만 볼 수 있는 곳에 보관합니다.</p>
+<p>모든 전송은 암호화됩니다. 클라우드 저장은 보안 규칙으로 본인 계정의 저장 칸만 읽고 쓸 수 있습니다. 보내 주신 기록은 개발자만 볼 수 있는 곳에 보관합니다.</p>
 
 <h2>7. 방침 변경</h2>
-<p>기능이 바뀌어 이 내용이 달라지면 이 페이지를 고치고 위의 최종 수정일을 바꿉니다. 시행일: 2026년 12월 14일</p>
+<p>기능이 바뀌어 이 내용이 달라지면 이 페이지를 고치고 위의 최종 수정일을 바꿉니다. 시행일: 2026년 12월 22일 (이전: 2026년 12월 14일)</p>
 
 <h2>개인정보처리자</h2><p><span data-company="controller">파이디아 스튜디오 (Paidia Studio)</span></p><h2>개인정보 보호책임자 및 문의</h2><p><span data-company="privacyOfficer">김기원 (KIWON KIM)</span><br><a data-email="privacy" href="mailto:privacy@paidiastudio.com"><span data-email-text="privacy">privacy@paidiastudio.com</span></a></p><p>비밀번호나 불필요한 민감정보는 보내지 마세요.</p></section><section id="en" lang="en" class="english"><p class="eyebrow">ENGLISH</p><p class="notice">Currently in a closed test with friends (Google Play closed/internal testing, TestFlight).</p><p><a class="button secondary" href="/game/">App &amp; Support</a><a class="button secondary" href="/game/privacy/">Privacy Policy</a><a class="button secondary" href="/game/delete-account/">Delete account &amp; data</a></p>
 <h2>Privacy Policy (English)</h2>
-<p class="updated">Blast Away (working title) · Last updated 2026-12-14</p>
-<p class="lead"><strong>The game has no sign-up, no login, and no servers of ours.</strong> Game progress is stored only on your device. The only information we receive is play logs that <strong>you choose to send</strong> with [Send Log]. The game engine (Unity) automatically sends diagnostic data to Unity (see 1-3).</p>
+<p class="updated">Blast Away (working title) · Last updated 2026-12-22</p>
+<p class="lead">Game progress is stored on your device and in <strong>cloud storage (Google Firebase)</strong>. When you first open the app, an anonymous <strong>guest account</strong> is created automatically; linking a Google or Apple account is optional. The game has <strong>rewarded ads you choose to watch (Google AdMob)</strong> and <strong>in-app purchases (Google Play, App Store)</strong>.</p>
 <h3>1. Information processed</h3>
-<p><strong>1-1. Saved game data</strong> — progress (cleared stages, stars), gear, in-game currency, and settings (sound, graphics, language). Stored only in the app's private storage on your device and never sent to us. Kept until you delete the app.</p>
-<p><strong>1-2. Play logs (test builds)</strong> — run results (stage, time, defeated enemies), chosen skill cards, summaries of movement and hits, app build number, device model, OS version, and graphics setting. Stored on the device (oldest removed first within a size limit). Sent <strong>only when you tap [Send Log]</strong> in Settings, through the app you choose (mail, messenger, etc.). Never sent automatically. Used only to tune difficulty and fix bugs. We delete logs you sent when the test ends, or right away on request.</p>
-<p><strong>1-3. Engine diagnostics (Unity)</strong> — crash and error information, app performance information, and a random per-installation identifier, sent automatically by the Unity engine's diagnostics to Unity Technologies to find the causes of crashes and errors. Unity keeps it for 90 days by default.</p>
-<p><strong>1-4. Not collected</strong> — name, email, phone number, contacts, location, photos, or advertising identifiers. The game has no ads or tracking tools, and test builds have no real payments.</p>
+<p><strong>1-1. Saved game data (all users)</strong> — progress (cleared stages, stars), gear, in-game currency, purchase records, settings (sound, graphics, language), save time, device model, and a random guest account ID. Stored in the app's private storage on your device and in your account's slot in Google Firebase (Cloud Firestore), to back up progress and, if you link an account, to continue on another device. Kept until you delete your account (Settings → Account → Delete Account deletes it immediately).</p>
+<p><strong>1-2. Account linking (optional)</strong> — your Google or Apple account identifier, email address (or Apple's relay address if you choose "Hide My Email"), and the name your account shares. Collected only when you tap [Link with Google] or [Link with Apple] in Settings → Account, and stored in Google Firebase Authentication for sign-in and continuing on other devices. Kept until you delete your account.</p>
+<p><strong>1-3. Ads (Google AdMob)</strong> — IP address (approximate location), advertising identifier (Android advertising ID; on iPhone, the IDFA only if you allow tracking), app interactions (ad views and taps, app launches), and diagnostics (crashes, performance). Sent automatically to Google by the Google ads SDK in the app, to show and measure ads, prevent fraud, and for analytics. Ads appear only when you tap [Watch Ad]. To turn off personalized ads: on iPhone, decline the tracking prompt (or Settings → Privacy &amp; Security → Tracking); on Android, delete your advertising ID in Settings → Privacy → Ads; in the EEA, UK and similar regions, use the consent form and [Ad Privacy Choices] in the game's settings. Declining does not change the game or rewarded ads. See the <a href="https://policies.google.com/privacy">Google Privacy Policy</a> and <a href="https://policies.google.com/technologies/partner-sites">how Google uses information from partner apps</a>.</p>
+<p><strong>1-4. Payments</strong> — payments are processed by Google Play and the App Store. We never receive your card or other payment details. The app receives only which product you bought and its transaction ID, to deliver and restore purchases.</p>
+<p><strong>1-5. Play logs (test builds)</strong> — run results (stage, time, defeated enemies), chosen skill cards, summaries of movement and hits, app build number, device model, OS version, and graphics setting. Stored on the device and sent <strong>only when you tap [Send Log]</strong> in Settings, through the app you choose. Used only to tune difficulty and fix bugs. Deleted when the test ends, or right away on request.</p>
+<p><strong>1-6. Engine diagnostics (Unity)</strong> — crash and error information, app performance information, and a random per-installation identifier, sent automatically by the Unity engine to Unity Technologies to find the causes of crashes. Unity keeps it for 90 days by default.</p>
+<p><strong>1-7. Not collected</strong> — phone number, contacts, precise location, photos, or payment details.</p>
 <h3>2. Sharing and selling</h3>
-<p>We do not sell or share user information with other companies or people.</p>
+<p>We do not sell user information. The ad information in 1-3 is received directly by Google to show and measure ads.</p>
 <h3>3. Processors and overseas transfer</h3>
-<p>Unity Technologies (United States and other countries) receives the engine diagnostics in 1-3, automatically over the internet while the app is in use, to diagnose crashes and errors. See the <a href="https://unity.com/legal/game-player-and-app-user-privacy-policy">Unity Game Player and App User Privacy Policy</a>.</p>
+<p>Google LLC (United States and other countries): Firebase stores 1-1 and 1-2 for saving and sign-in; AdMob receives 1-3 for ads. Apple Inc.: account information in 1-2 when you link with Apple. Unity Technologies: 1-6 for crash diagnosis (see the <a href="https://unity.com/legal/game-player-and-app-user-privacy-policy">Unity Game Player and App User Privacy Policy</a>). All data is sent over the internet with encryption (TLS) while the app is in use.</p>
 <h3>4. Children</h3>
 <p>The game is not directed at children under 14, and we do not knowingly collect children's personal information.</p>
 <h3>5. Your rights</h3>
-<p>Deleting the app deletes the game data on your device. To access or delete play logs you sent, email us with the date and the way you sent them. Engine diagnostics are linked only to a random identifier, not to your name or contacts; if you want them deleted, email us and we will request deletion from Unity.</p>
+<p><strong>Delete your account:</strong> in the game, Settings → Account → tap [Delete Account] twice; your cloud save and account information are deleted immediately. To delete without the app, see <a href="/game/delete-account/#en">Delete account &amp; data</a>. Deleting the app deletes the game data on your device. To access or delete play logs or engine diagnostics, email us. You can turn off personalized ads at any time as described in 1-3.</p>
 <h3>6. Security</h3>
-<p>Game data and play logs are kept in app-private storage protected by the operating system. Logs you send are kept where only the developer can see them.</p>
+<p>All transfers are encrypted. Security rules let each account read and write only its own cloud save. Logs you send are kept where only the developer can see them.</p>
 <h3>7. Changes</h3>
-<p>If a feature change makes this policy inaccurate, we update this page and the date above. Effective date: December 14, 2026.</p>
+<p>If a feature change makes this policy inaccurate, we update this page and the date above. Effective date: December 22, 2026 (previous: December 14, 2026).</p>
 <h3>Data controller</h3><p><span data-company="controller">파이디아 스튜디오 (Paidia Studio)</span></p><h3>Privacy officer and contact</h3><p><span data-company="privacyOfficer">김기원 (KIWON KIM)</span><br><a data-email="privacy" href="mailto:privacy@paidiastudio.com"><span data-email-text="privacy">privacy@paidiastudio.com</span></a></p><p>Do not send passwords or unnecessary sensitive information.</p></section></div></main><footer class="site-footer"><div class="wrap"><div class="footer-top"><a class="brand" href="/">Paidia Studio</a><nav class="footer-links" aria-label="Footer"><a href="/about/">회사 정보 / About</a><a href="/contact/">문의 / Contact</a><a href="/privacy/">개인정보 / Privacy</a><a href="/terms/">약관 / Terms</a></nav></div><div data-company-details><p>파이디아 스튜디오 / Paidia Studio · <a data-email="contact" href="mailto:contact@paidiastudio.com"><span data-email-text="contact">contact@paidiastudio.com</span></a></p><noscript>상세 회사 정보는 JavaScript 활성화 후 확인하거나 이메일로 문의해 주세요. / Enable JavaScript for business details or contact us by email.</noscript></div><p class="copyright">© 2026 Paidia Studio. All rights reserved.</p></div></footer></body></html>
