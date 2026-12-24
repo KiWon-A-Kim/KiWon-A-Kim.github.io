@@ -11,6 +11,8 @@ const company = {
   representative: '김기원',
   representativeEn: 'KIWON KIM',
   registration: '170-31-01826',
+  mailOrderRegistration: '제2026-경기파주-5125호 (경기도 파주시)',
+  mailOrderRegistrationEn: '2026-Gyeonggi Paju-5125 (Paju-si, Gyeonggi-do)',
   address: '경기도 파주시',
   addressEn: 'Paju-si, Gyeonggi-do, Republic of Korea',
   email: publicEmails.contact,
@@ -21,8 +23,8 @@ const company = {
   gameEn: 'New Game (In Planning)'
 };
 const fields = {
-  ko: [['상호', 'name'], ['대표자', 'representative'], ['사업자등록번호', 'registration'], ['소재지', 'address'], ['대표 이메일', 'email']],
-  en: [['Business name', 'nameEn'], ['Representative', 'representativeEn'], ['Business Registration No.', 'registration'], ['Location', 'addressEn'], ['Email', 'email']]
+  ko: [['상호', 'name'], ['대표자', 'representative'], ['사업자등록번호', 'registration'], ['통신판매업 신고번호', 'mailOrderRegistration'], ['소재지', 'address'], ['대표 이메일', 'email']],
+  en: [['Business name', 'nameEn'], ['Representative', 'representativeEn'], ['Business Registration No.', 'registration'], ['Mail-order business registration no.', 'mailOrderRegistrationEn'], ['Location', 'addressEn'], ['Email', 'email']]
 };
 document.querySelectorAll('[data-email]').forEach(link => {
   const address = publicEmails[link.dataset.email];
@@ -40,8 +42,8 @@ document.querySelectorAll('[data-company-details]').forEach(container => {
       const line = document.createElement('p');
       line.lang = lang;
       line.textContent = lang === 'ko'
-        ? `${company.name} | 대표 ${company.representative} | 사업자등록번호 ${company.registration} | `
-        : `${company.nameEn} | Representative: ${company.representativeEn} | Business Registration No. ${company.registration} | `;
+        ? `${company.name} | 대표 ${company.representative} | 사업자등록번호 ${company.registration} | 통신판매업 신고번호 ${company.mailOrderRegistration} | `
+        : `${company.nameEn} | Representative: ${company.representativeEn} | Business Registration No. ${company.registration} | Mail-order business registration no. ${company.mailOrderRegistrationEn} | `;
       const email = document.createElement('a');
       email.href = 'mailto:' + company.email;
       email.textContent = company.email;
